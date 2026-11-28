@@ -63,4 +63,10 @@ class ExampleUnitTest {
     assertFalse(state.isPriceRangeFiltered)
     assertEquals(6, state.filteredWatches.size)
   }
+
+  @Test
+  fun catalogWatches_allHaveLocalImageOrFallbackDrawable() {
+    val watches = com.example.data.ChronovaCatalog.watches
+    assertTrue(watches.all { it.imageResId != null || it.fallbackResId != null })
+  }
 }

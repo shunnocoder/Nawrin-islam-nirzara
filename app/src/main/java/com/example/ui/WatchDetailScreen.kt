@@ -197,6 +197,8 @@ fun WatchDetailScreen(
   if (showFullResLightbox) {
     HighResImageLightbox(
       imageUrl = watch.imageUrl,
+      imageResId = watch.imageResId,
+      fallbackResId = watch.fallbackResId,
       title = watch.name,
       subtitle = "${watch.caseSpec} • ${selectedSwatch.label}",
       onDismiss = { showFullResLightbox = false },
@@ -331,6 +333,8 @@ private fun DetailHighResGallery(
   ) {
     ChronovaImage(
       imageUrl = watch.imageUrl,
+      imageResId = watch.imageResId,
+      fallbackResId = watch.fallbackResId,
       contentDescription = "${watch.name} high resolution timepiece view",
       contentScale = ContentScale.Crop,
       highResolution = true,
@@ -742,6 +746,8 @@ private fun DetailBottomActionBar(
 @Composable
 private fun HighResImageLightbox(
   imageUrl: String,
+  imageResId: Int?,
+  fallbackResId: Int?,
   title: String,
   subtitle: String,
   onDismiss: () -> Unit,
@@ -765,6 +771,8 @@ private fun HighResImageLightbox(
       Box(modifier = Modifier.fillMaxSize()) {
         ChronovaImage(
           imageUrl = imageUrl,
+          imageResId = imageResId,
+          fallbackResId = fallbackResId,
           contentDescription = "$title high resolution zoom view",
           contentScale = ContentScale.Fit,
           highResolution = true,

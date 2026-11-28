@@ -1,6 +1,8 @@
 package com.example.data
 
+import androidx.annotation.DrawableRes
 import androidx.compose.ui.graphics.Color
+import com.example.R
 import com.example.ui.theme.ChampagneGold
 import com.example.ui.theme.IvoryWhite
 import com.example.ui.theme.MatteBlack
@@ -65,6 +67,8 @@ data class WatchProduct(
   val rating: String,
   val reviewsCount: Int,
   val imageUrl: String,
+  @DrawableRes val imageResId: Int? = null,
+  @DrawableRes val fallbackResId: Int? = null,
   val swatches: List<WatchSwatch>,
   val movement: String,
   val caseSpec: String,
@@ -133,6 +137,7 @@ object ChronovaCatalog {
       reviewsCount = 42,
       imageUrl =
         "https://lh3.googleusercontent.com/aida/ALJJyrB8Tm5v8GAsqsKB_1L4n3bS4W3IBwvApfzZmx08QpczohMdWsOXfXSLFcQ35QSJaAUHvaDZCnQeWZJt3EY8UhVyBJdWf1aQAaWr5y1REjOLdfaGiZkM8ibSGYIbI4i1h28gyNIR-YhjVmQ78x-Tutn4Cygp774F3CnDF_p_Xg_G0cdUugGAQmr7M-uPuZZpVDxUdYIvANrUuTUt8814W-9vwGpFXU1xgG9KnMhVG4DZx0mMtOETOGUdNka99Ib8WA",
+      imageResId = R.drawable.img_watch_sovereign_noir,
       swatches = listOf(
         WatchSwatch.MATTE_BLACK,
         WatchSwatch.CHAMPAGNE_GOLD,
@@ -160,6 +165,7 @@ object ChronovaCatalog {
       reviewsCount = 31,
       imageUrl =
         "https://lh3.googleusercontent.com/aida/ALJJyrBf6HydbfaTa6lXHcG-xramc1I-r_W1ocHb6-diMaBto6yis-zeVb09itVTLDDzsaqs1UphHvdj0y0CD_2ugRnjrgEYZ3jHUglfQiXOId0z5G8ZpKZAhKwsunJuQcan8tRXSAToWJbwW2IiOqxmeEYwnYcTCtIlhkKXNl22iGQ7ocbtfPMl5A_gqkR34f3IV-gD6sFWOunmJzK83zaaru4RxvJmVbELy-d86drwAMJ9qe6CZFcdPeiEDrvF8GpC9Z0B04Q",
+      imageResId = R.drawable.img_watch_aurelia_ivory,
       swatches = listOf(WatchSwatch.CHAMPAGNE_GOLD, WatchSwatch.MATTE_BLACK),
       movement = "Swiss Quartz Ronda",
       caseSpec = "40mm Gold PVD",
@@ -182,6 +188,7 @@ object ChronovaCatalog {
       reviewsCount = 27,
       imageUrl =
         "https://lh3.googleusercontent.com/aida/ALJJyrBJ_AJHPOp2IX1US7iEb1-SgJjtYk8-MtDkhB-FmN7fejhQ9OAE0y3A1XZzhbpK5djyLRejELgw2Nhkpcq9STZp6G0Llbbiv4W0JcnD8mQShsvsjpGGk26KJkUJAg25JdYhPNlXhJ6azy1LhJE3ORsQxufHYONSUnA8br1_NPfJCM6etVsT00v5fawUVneqU42-mIzBU8DaTuxMctTGdu1Ip1YIEEzSuI6N33p_NwEPyo9sZi_u-BtCw8LUlLq4Rg",
+      imageResId = R.drawable.img_watch_vanguard_steel,
       swatches = listOf(WatchSwatch.SILVER, WatchSwatch.MATTE_BLACK),
       movement = "Automatic 28,800 vph",
       caseSpec = "41mm Brushed Steel",
@@ -205,6 +212,7 @@ object ChronovaCatalog {
       reviewsCount = 54,
       imageUrl =
         "https://lh3.googleusercontent.com/aida/ALJJyrDA1mRcbK2Ko2FyOzIpOCFI4b0Q5ZzYdK7OtD-TwdrJHm_xeCkx00t4NYAecfbFOEmRweftgV230to8WNXiga8VnvJLaP1DGN6No6p9c_SEybHETxSbZQaMZ3XMYGtsBdzwxmUYD6-XejRNKVLvUD7I--7obyzMSpyGNT0q7XFtSijRalEmOg9oROAvzAQyjrej8LDJd6TQY1VJB7zlviRFY6HL2U7G-MjbPHEf_D2Mgzp6lmfcfeYsB5fkDscnuw",
+      imageResId = R.drawable.img_watch_lumiere_rosegold,
       swatches = listOf(WatchSwatch.CHAMPAGNE_GOLD, WatchSwatch.SILVER),
       movement = "Swiss Quartz Caliber",
       caseSpec = "32mm Rose Gold PVD",
@@ -228,6 +236,7 @@ object ChronovaCatalog {
       reviewsCount = 39,
       imageUrl =
         "https://lh3.googleusercontent.com/aida/ALJJyrBlvgdBAu5-saQ5lCcvwj5ArjIrN1MkH1JvmG8oVg8QITTSNIqoZYeNy01lY_RVKm4GtT7ZDZnqR1wXRv47FIueEo62VHJ2HGEh_MQqSroGvPnAWCQ4X4uz4xNbSHDty4ldFNN1Qmb8ZX4zYanhWsmubJ4gr_E8ervDg15sLjxn35RFjdHbd1xBF9egI8Om-zVRk5pZvqlttv-zN0S6PX-0xBD04LZE_Zq2yLrTL9n7TQL5QiLPoFQZsQDRCDcoIY0",
+      imageResId = R.drawable.img_watch_elan_mesh,
       swatches = listOf(
         WatchSwatch.CHAMPAGNE_GOLD,
         WatchSwatch.IVORY_WHITE,
@@ -254,6 +263,7 @@ object ChronovaCatalog {
       reviewsCount = 23,
       imageUrl =
         "https://lh3.googleusercontent.com/aida/ALJJyrDwbUorvE_AusPkUsbY4b_dbzjrYyJWWTHdAt7Mqf2cFImiLSFRWPFZlc-piVEVN45dGEX7FSzbvdoteetrTq6IXuVXRlIdHe0ztk7SCrwmeLWwsAb7NzlK8jjaTPX_Yv8WBaAJeM0CfMV9iDkvRl21X5FL7FnVU1W5tqbieR0kdloyhuDd0_1kfFbpwVNqEmDnXG5swq0FqPClYZrHE-hAJ4wRjSUI0eDdriceb_Rjl2AsK0ktQnKBfD5zY9S7o0VSQG1_3Q",
+      fallbackResId = R.drawable.img_watch_lumiere_rosegold,
       swatches = listOf(WatchSwatch.SILVER, WatchSwatch.CHAMPAGNE_GOLD),
       movement = "Swiss Quartz Caliber",
       caseSpec = "34mm 316L Steel",

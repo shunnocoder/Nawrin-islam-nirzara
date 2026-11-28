@@ -100,6 +100,8 @@ fun QuickViewModalSheet(
         ) {
           ChronovaImage(
             imageUrl = watch.imageUrl,
+            imageResId = watch.imageResId,
+            fallbackResId = watch.fallbackResId,
             contentDescription = watch.name,
             contentScale = ContentScale.Crop,
             modifier = Modifier
@@ -451,6 +453,8 @@ fun WishlistSheet(
               ) {
                 ChronovaImage(
                   imageUrl = watch.imageUrl,
+                  imageResId = watch.imageResId,
+                  fallbackResId = watch.fallbackResId,
                   contentDescription = watch.name,
                   modifier = Modifier
                     .size(72.dp, 88.dp)

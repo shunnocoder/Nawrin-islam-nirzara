@@ -220,6 +220,7 @@ fun HeroSection(
   ) {
     ChronovaImage(
       imageUrl = ChronovaCatalog.HERO_IMAGE_URL,
+      imageResId = R.drawable.img_watch_sovereign_noir,
       contentDescription = "CHRONOVA flagship luxury watches on obsidian stone",
       contentScale = ContentScale.Crop,
       modifier = Modifier.matchParentSize(),
@@ -353,6 +354,8 @@ fun MaisonCollectionsSection(
               "Chronographs, Luxury Classic, Minimalist, Sport, Leather & Stainless Steel.",
             ctaLabel = "EXPLORE MEN'S",
             imageUrl = ChronovaCatalog.watches[1].imageUrl,
+            imageResId = ChronovaCatalog.watches[1].imageResId,
+            fallbackResId = ChronovaCatalog.watches[1].fallbackResId,
             testTag = "maison_men_card",
             onClick = onExploreMen,
             modifier = Modifier.weight(1f),
@@ -364,6 +367,8 @@ fun MaisonCollectionsSection(
               "Rose Gold, Diamond-Style, Elegant Luxury, Minimalist, Classic Leather & Modern Fashion.",
             ctaLabel = "EXPLORE WOMEN'S",
             imageUrl = ChronovaCatalog.watches[3].imageUrl,
+            imageResId = ChronovaCatalog.watches[3].imageResId,
+            fallbackResId = ChronovaCatalog.watches[3].fallbackResId,
             testTag = "maison_women_card",
             onClick = onExploreWomen,
             modifier = Modifier.weight(1f),
@@ -381,6 +386,8 @@ fun MaisonCollectionsSection(
               "Chronographs, Luxury Classic, Minimalist, Sport, Leather & Stainless Steel.",
             ctaLabel = "EXPLORE MEN'S",
             imageUrl = ChronovaCatalog.watches[1].imageUrl,
+            imageResId = ChronovaCatalog.watches[1].imageResId,
+            fallbackResId = ChronovaCatalog.watches[1].fallbackResId,
             testTag = "maison_men_card",
             onClick = onExploreMen,
             modifier = Modifier.fillMaxWidth(),
@@ -392,6 +399,8 @@ fun MaisonCollectionsSection(
               "Rose Gold, Diamond-Style, Elegant Luxury, Minimalist, Classic Leather & Modern Fashion.",
             ctaLabel = "EXPLORE WOMEN'S",
             imageUrl = ChronovaCatalog.watches[3].imageUrl,
+            imageResId = ChronovaCatalog.watches[3].imageResId,
+            fallbackResId = ChronovaCatalog.watches[3].fallbackResId,
             testTag = "maison_women_card",
             onClick = onExploreWomen,
             modifier = Modifier.fillMaxWidth(),
@@ -409,6 +418,8 @@ private fun MaisonEditCard(
   description: String,
   ctaLabel: String,
   imageUrl: String,
+  imageResId: Int?,
+  fallbackResId: Int?,
   testTag: String,
   onClick: () -> Unit,
   modifier: Modifier = Modifier,
@@ -472,6 +483,8 @@ private fun MaisonEditCard(
 
       ChronovaImage(
         imageUrl = imageUrl,
+        imageResId = imageResId,
+        fallbackResId = fallbackResId,
         contentDescription = title,
         contentScale = ContentScale.Crop,
         modifier = Modifier
@@ -865,6 +878,8 @@ fun WatchProductCard(
       ) {
         ChronovaImage(
           imageUrl = watch.imageUrl,
+          imageResId = watch.imageResId,
+          fallbackResId = watch.fallbackResId,
           contentDescription = watch.name,
           contentScale = ContentScale.Crop,
           modifier = Modifier.fillMaxSize(),

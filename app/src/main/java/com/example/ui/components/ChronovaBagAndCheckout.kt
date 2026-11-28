@@ -229,6 +229,8 @@ private fun CartItemRow(
     ) {
       ChronovaImage(
         imageUrl = item.watch.imageUrl,
+        imageResId = item.watch.imageResId,
+        fallbackResId = item.watch.fallbackResId,
         contentDescription = item.watch.name,
         modifier = Modifier
           .size(width = 78.dp, height = 96.dp)

@@ -99,6 +99,8 @@ fun NewArrivalsSection(
             )
             ChronovaImage(
               imageUrl = ChronovaCatalog.watches[2].imageUrl,
+              imageResId = ChronovaCatalog.watches[2].imageResId,
+              fallbackResId = ChronovaCatalog.watches[2].fallbackResId,
               contentDescription = "CHRONOVA Exclusive Sovereign Heritage Steel Watch",
               contentScale = ContentScale.Crop,
               modifier = Modifier
@@ -114,6 +116,8 @@ fun NewArrivalsSection(
             )
             ChronovaImage(
               imageUrl = ChronovaCatalog.watches[2].imageUrl,
+              imageResId = ChronovaCatalog.watches[2].imageResId,
+              fallbackResId = ChronovaCatalog.watches[2].fallbackResId,
               contentDescription = "CHRONOVA Exclusive Sovereign Heritage Steel Watch",
               contentScale = ContentScale.Crop,
               modifier = Modifier
@@ -238,6 +242,7 @@ fun BrandStorySection() {
               ) {
                 ChronovaImage(
                   imageUrl = ChronovaCatalog.CRAFTSMANSHIP_IMAGE_URL,
+                  fallbackResId = ChronovaCatalog.watches[1].imageResId,
                   contentDescription = "Master watchmaker assembling a mechanical movement",
                   contentScale = ContentScale.Crop,
                   modifier = Modifier
@@ -258,6 +263,7 @@ fun BrandStorySection() {
               ) {
                 ChronovaImage(
                   imageUrl = ChronovaCatalog.CRAFTSMANSHIP_IMAGE_URL,
+                  fallbackResId = ChronovaCatalog.watches[1].imageResId,
                   contentDescription = "Master watchmaker assembling a mechanical movement",
                   contentScale = ContentScale.Crop,
                   modifier = Modifier

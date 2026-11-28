@@ -1,10 +1,12 @@
 package com.example.ui.components
 
+import androidx.annotation.DrawableRes
 import androidx.compose.animation.core.RepeatMode
 import androidx.compose.animation.core.animateFloat
 import androidx.compose.animation.core.infiniteRepeatable
 import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.tween
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
@@ -20,6 +22,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
 import coil.compose.SubcomposeAsyncImage
 import coil.request.ImageRequest
@@ -33,7 +36,19 @@ fun ChronovaImage(
   modifier: Modifier = Modifier,
   contentScale: ContentScale = ContentScale.Crop,
   highResolution: Boolean = false,
+  @DrawableRes imageResId: Int? = null,
+  @DrawableRes fallbackResId: Int? = null,
 ) {
+  if (imageResId != null) {
+    Image(
+      painter = painterResource(id = imageResId),
+      contentDescription = contentDescription,
+      modifier = modifier,
+      contentScale = contentScale,
+    )
+    return
+  }
+
   val context = LocalContext.current
   SubcomposeAsyncImage(
     model = ImageRequest.Builder(context)
@@ -52,18 +67,27 @@ fun ChronovaImage(
       LuxuryImagePlaceholder(modifier = Modifier.fillMaxSize())
     },
     error = {
-      Box(
-        modifier = Modifier
-          .fillMaxSize()
-          .background(MaterialTheme.colorScheme.surfaceContainerLow),
-        contentAlignment = Alignment.Center,
-      ) {
-        Icon(
-          imageVector = Icons.Outlined.Watch,
-          contentDescription = null,
-          tint = ChampagneGold.copy(alpha = 0.7f),
-          modifier = Modifier.size(40.dp),
+      if (fallbackResId != null) {
+        Image(
+          painter = painterResource(id = fallbackResId),
+          contentDescription = contentDescription,
+          modifier = Modifier.fillMaxSize(),
+          contentScale = contentScale,
         )
+      } else {
+        Box(
+          modifier = Modifier
+            .fillMaxSize()
+            .background(MaterialTheme.colorScheme.surfaceContainerLow),
+          contentAlignment = Alignment.Center,
+        ) {
+          Icon(
+            imageVector = Icons.Outlined.Watch,
+            contentDescription = null,
+            tint = ChampagneGold.copy(alpha = 0.7f),
+            modifier = Modifier.size(40.dp),
+          )
+        }
       }
     },
   )
