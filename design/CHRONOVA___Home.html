@@ -1,0 +1,960 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHRONOVA — Time Is Your Signature.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="78935237fef9e33a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'champagne-gold': '#C8A464',
+        'matte-black': '#141414',
+        'ivory-white': '#FAF8F5',
+        'silver': '#A9ACAC',
+        'success': '#1B5E20',
+        'on-success': '#FFFFFF',
+        'light-primary': '#141414',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1C1B1B',
+        'light-on-primary-container': '#E5E2E1',
+        'light-secondary': '#765A21',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEED8',
+        'light-on-secondary-container': '#412D00',
+        'light-tertiary': '#474646',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FBF9F6',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FBF9F6',
+        'light-surface-dim': '#EAE8E5',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F0',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#EAE8E5',
+        'light-surface-container-highest': '#E4E2DF',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#E0E3E3',
+        'light-on-surface-variant': '#444748',
+        'light-outline': '#747878',
+        'light-outline-variant': '#D5D4D0',
+        'light-inverse-surface': '#1C1B1B',
+        'light-inverse-on-surface': '#F5F3F0',
+        'dark-primary': '#E5E2E1',
+        'dark-on-primary': '#141414',
+        'dark-primary-container': '#1C1B1B',
+        'dark-on-primary-container': '#F5F3F0',
+        'dark-secondary': '#E7C17E',
+        'dark-on-secondary': '#412D00',
+        'dark-secondary-container': '#5C420A',
+        'dark-on-secondary-container': '#FFEED8',
+        'dark-tertiary': '#CAC6C4',
+        'dark-on-tertiary': '#1C1B1A',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#131412',
+        'dark-on-background': '#E4E2DF',
+        'dark-surface': '#141414',
+        'dark-surface-dim': '#0E0E0D',
+        'dark-surface-bright': '#2A2A28',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#F5F3F0',
+        'dark-surface-variant': '#444748',
+        'dark-on-surface-variant': '#C4C7C7',
+        'dark-outline': '#8E9192',
+        'dark-outline-variant': '#444748',
+        'dark-inverse-surface': '#FBF9F6',
+        'dark-inverse-on-surface': '#1B1C1A',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+        '4xl': '96px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Playfair"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.6px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'image-zoom': '450ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'image-zoom': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,400..700;1,5..1200,400..600&amp;family=Poppins:wght@300;400;500;600&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-champagne-gold selection:text-matte-black">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-matte-black text-ivory-white border-b border-dark-outline-variant px-md py-sm text-center">
+      <p data-design-text-token="label-sm" class="font-label text-label-sm tracking-widest uppercase">
+        Complimentary 24H Express Delivery in Dhaka • bKash, Nagad &amp; Cash on Delivery • 2-Year Official Warranty
+      </p>
+    </div>
+
+    <!-- Primary Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-md md:px-xl h-20 flex items-center justify-between gap-lg">
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 text-light-on-surface hover:text-light-secondary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[24px]">menu</span>
+        </button>
+
+        <!-- Brand Logo -->
+        <a href="#top" class="flex flex-col items-start group">
+          <span data-design-text-token="title-lg" class="font-display text-title-lg tracking-widest text-light-on-surface uppercase">CHRONOVA</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm tracking-widest text-light-secondary hidden sm:block">Time Is Your Signature</span>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-xl">
+          <a href="#top" data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-wider text-light-on-surface border-b-2 border-champagne-gold pb-xs">Home</a>
+          <a href="#collections" onclick="filterByGender(&#39;Men&#39;)" data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-wider text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Men</a>
+          <a href="#collections" onclick="filterByGender(&#39;Women&#39;)" data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-wider text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Women</a>
+          <a href="#collections" onclick="filterByGender(&#39;All&#39;)" data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-wider text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Collections</a>
+          <a href="#new-arrivals" data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-wider text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">New Arrivals</a>
+          <a href="#about" data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-wider text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">About Us</a>
+          <a href="#contact" data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-wider text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <!-- Utility Icons -->
+        <div class="flex items-center gap-sm md:gap-md">
+          <button id="search-toggle-btn" type="button" aria-label="Search timepieces" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]">search</span>
+          </button>
+          <a href="#contact" aria-label="Customer account" class="hidden sm:inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]">person</span>
+          </a>
+          <button id="wishlist-btn" type="button" aria-label="Wishlist" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]">favorite</span>
+            <span id="wishlist-count" data-design-text-token="label-sm" class="hidden absolute -top-xs -right-xs w-5 h-5 rounded-full bg-champagne-gold text-matte-black font-label text-label-sm flex items-center justify-center tabular-nums">0</span>
+          </button>
+          <button id="cart-open-btn" type="button" aria-label="Shopping bag" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+            <span id="cart-count" data-design-text-token="label-sm" class="absolute -top-xs -right-xs w-5 h-5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm flex items-center justify-center tabular-nums">1</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Expandable Smart Search Bar -->
+      <div id="search-bar-drawer" class="hidden border-t border-light-outline-variant bg-light-surface-container-low px-md md:px-xl py-md">
+        <div class="max-w-3xl mx-auto flex items-center gap-md">
+          <div class="relative flex-1 flex items-center">
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-md pointer-events-none" aria-hidden="true">search</span>
+            <input id="smart-search-input" type="search" placeholder="Search by model, chronograph, rose gold, leather strap..." class="w-full pl-2xl pr-md py-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-champagne-gold">
+          </div>
+          <button id="search-close-btn" type="button" class="px-md py-sm text-label-lg font-label uppercase tracking-wider text-light-on-surface-variant hover:text-light-on-surface">Close</button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-nav-drawer" class="hidden lg:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-md py-lg">
+        <nav class="flex flex-col gap-md">
+          <a href="#top" data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-wider text-light-on-surface">Home</a>
+          <a href="#collections" onclick="filterByGender(&#39;Men&#39;)" data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-wider text-light-on-surface-variant">Men&#39;s Collection</a>
+          <a href="#collections" onclick="filterByGender(&#39;Women&#39;)" data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-wider text-light-on-surface-variant">Women&#39;s Collection</a>
+          <a href="#collections" onclick="filterByGender(&#39;All&#39;)" data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-wider text-light-on-surface-variant">All Collections</a>
+          <a href="#new-arrivals" data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-wider text-light-on-surface-variant">New Arrivals</a>
+          <a href="#about" data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-wider text-light-on-surface-variant">About Us</a>
+          <a href="#contact" data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-wider text-light-on-surface-variant">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Full-Screen Luxury Hero Section -->
+      <section class="relative bg-matte-black text-ivory-white overflow-hidden">
+        <div class="relative min-h-[580px] lg:min-h-[680px] flex items-center">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAaEmdjgdqYgDS8uPeSbFPSx6mWeda5Jn1TMa4V-0JQ7Ir5FYBzO2zi08BbakDzTZeajQ2u2m3409E8ik2WbuIdV-OH2wNBZJ1KqmBc9NwhRUxwPMhCJHr0mWt_6KvgPsSFlJDvw_z5jtrhD9Julgy_v0_JniAqichRSlRD4CTV3pvmVEvlK1kg6UETXLAretGznY9fps1hGY0kEe4if6MHCMUGm6iJ6cK205JUqgWSeqoe" alt="CHRONOVA flagship luxury watches for men and women on obsidian stone" class="absolute inset-0 w-full h-full object-cover object-center" data-stitch-original-src="401f70a705ec91d7===../../images/hero_watch.jpg">
+          <div class="absolute inset-0 bg-gradient-to-r from-matte-black via-matte-black/85 to-matte-black/35"></div>
+
+          <div class="relative z-10 max-w-7xl mx-auto px-md md:px-xl py-3xl w-full">
+            <div class="max-w-xl flex flex-col gap-lg">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-widest text-champagne-gold">
+                CHRONOVA • Haute Horlogerie
+              </span>
+              <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-ivory-white text-balance">
+                Elegance That Stands The Test of Time.
+              </h1>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface max-w-prose text-pretty">
+                Discover timeless craftsmanship. Define your own style with precision-engineered timepieces crafted in sapphire crystal and 316L steel.
+              </p>
+              <div class="flex flex-wrap items-center gap-md pt-sm">
+                <a href="#collections" onclick="filterByGender(&#39;Men&#39;)" data-component-id="button-gold" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center px-xl py-md bg-champagne-gold text-matte-black rounded-sm uppercase tracking-widest hover:bg-light-secondary hover:text-light-on-secondary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Shop Men</span>
+                </a>
+                <a href="#collections" onclick="filterByGender(&#39;Women&#39;)" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-xl py-md border border-ivory-white text-ivory-white bg-transparent rounded-sm uppercase tracking-widest hover:bg-ivory-white hover:text-matte-black transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Shop Women</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Dual Maison Collections Showcase (Men & Women) -->
+      <section class="max-w-7xl mx-auto px-md md:px-xl py-3xl">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-xl items-stretch">
+          <!-- Men's Maison Card -->
+          <div class="group relative bg-light-surface-container-low border border-light-outline-variant rounded-DEFAULT overflow-hidden grid grid-cols-1 sm:grid-cols-2 items-center hover:border-champagne-gold transition-colors duration-state-change">
+            <div class="p-xl flex flex-col gap-md">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest text-light-secondary">For Gentlemen</span>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Men&#39;s Edit</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Chronographs, Luxury Classic, Minimalist, Sport, Leather &amp; Stainless Steel.
+              </p>
+              <a href="#collections" onclick="filterByGender(&#39;Men&#39;)" class="inline-flex items-center gap-xs font-label text-label-lg uppercase tracking-wider text-light-on-surface hover:text-light-secondary transition-colors duration-state-change pt-xs">
+                <span data-design-text-token="label-lg">Explore Men&#39;s</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+            <div class="aspect-[3/4] sm:h-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBf6HydbfaTa6lXHcG-xramc1I-r_W1ocHb6-diMaBto6yis-zeVb09itVTLDDzsaqs1UphHvdj0y0CD_2ugRnjrgEYZ3jHUglfQiXOId0z5G8ZpKZAhKwsunJuQcan8tRXSAToWJbwW2IiOqxmeEYwnYcTCtIlhkKXNl22iGQ7ocbtfPMl5A_gqkR34f3IV-gD6sFWOunmJzK83zaaru4RxvJmVbELy-d86drwAMJ9qe6CZFcdPeiEDrvF8GpC9Z0B04Q" alt="CHRONOVA Men&#39;s Classic Leather Watch" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-zoom ease-image-zoom" data-stitch-original-src="5a4da07eebb86e3e===../../images/watch_men_classic_leather.jpg">
+            </div>
+          </div>
+
+          <!-- Women's Maison Card -->
+          <div class="group relative bg-light-surface-container-low border border-light-outline-variant rounded-DEFAULT overflow-hidden grid grid-cols-1 sm:grid-cols-2 items-center hover:border-champagne-gold transition-colors duration-state-change">
+            <div class="p-xl flex flex-col gap-md">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest text-light-secondary">For Ladies</span>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Women&#39;s Edit</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Rose Gold, Diamond-Style, Elegant Luxury, Minimalist, Classic Leather &amp; Modern Fashion.
+              </p>
+              <a href="#collections" onclick="filterByGender(&#39;Women&#39;)" class="inline-flex items-center gap-xs font-label text-label-lg uppercase tracking-wider text-light-on-surface hover:text-light-secondary transition-colors duration-state-change pt-xs">
+                <span data-design-text-token="label-lg">Explore Women&#39;s</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+            <div class="aspect-[3/4] sm:h-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDA1mRcbK2Ko2FyOzIpOCFI4b0Q5ZzYdK7OtD-TwdrJHm_xeCkx00t4NYAecfbFOEmRweftgV230to8WNXiga8VnvJLaP1DGN6No6p9c_SEybHETxSbZQaMZ3XMYGtsBdzwxmUYD6-XejRNKVLvUD7I--7obyzMSpyGNT0q7XFtSijRalEmOg9oROAvzAQyjrej8LDJd6TQY1VJB7zlviRFY6HL2U7G-MjbPHEf_D2Mgzp6lmfcfeYsB5fkDscnuw" alt="CHRONOVA Women&#39;s Rose Gold Diamond Watch" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-zoom ease-image-zoom" data-stitch-original-src="c79e8dd5fd955ced===../../images/watch_women_rose_gold.jpg">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Signature Timepieces & Filterable Catalog -->
+      <section id="collections" class="bg-light-surface-container-low border-y border-light-outline-variant py-3xl">
+        <div class="max-w-7xl mx-auto px-md md:px-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-lg mb-xl">
+            <div class="flex flex-col gap-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest text-light-secondary">Curated Selection</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Best-Selling Timepieces</h2>
+            </div>
+
+            <!-- Gender Tabs & Sort -->
+            <div class="flex flex-wrap items-center gap-md">
+              <div class="inline-flex border border-light-outline-variant rounded-sm bg-light-surface-container-lowest p-xs gap-xs" role="tablist" aria-label="Collection gender filter">
+                <button type="button" data-gender-tab="All" onclick="filterByGender(&#39;All&#39;)" class="gender-tab px-md py-sm rounded-sm font-label text-label-lg uppercase tracking-wider bg-light-primary text-light-on-primary transition-colors duration-state-change">All</button>
+                <button type="button" data-gender-tab="Men" onclick="filterByGender(&#39;Men&#39;)" class="gender-tab px-md py-sm rounded-sm font-label text-label-lg uppercase tracking-wider text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Men</button>
+                <button type="button" data-gender-tab="Women" onclick="filterByGender(&#39;Women&#39;)" class="gender-tab px-md py-sm rounded-sm font-label text-label-lg uppercase tracking-wider text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Women</button>
+              </div>
+
+              <select id="sort-select" onchange="renderCatalog()" aria-label="Sort watches" class="px-md py-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-label text-label-lg text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-champagne-gold">
+                <option value="featured">Sort: Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Category Filter Pills -->
+          <div id="category-pills" class="flex flex-wrap items-center gap-sm mb-2xl">
+            <button type="button" data-cat="All" onclick="filterByCategory(&#39;All&#39;)" class="cat-pill px-md py-xs rounded-full border border-light-primary bg-light-primary text-light-on-primary font-label text-label-sm uppercase tracking-wider">All Styles</button>
+            <button type="button" data-cat="Chronograph" onclick="filterByCategory(&#39;Chronograph&#39;)" class="cat-pill px-md py-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:border-light-primary font-label text-label-sm uppercase tracking-wider">Chronograph</button>
+            <button type="button" data-cat="Luxury Classic" onclick="filterByCategory(&#39;Luxury Classic&#39;)" class="cat-pill px-md py-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:border-light-primary font-label text-label-sm uppercase tracking-wider">Luxury Classic</button>
+            <button type="button" data-cat="Sport" onclick="filterByCategory(&#39;Sport&#39;)" class="cat-pill px-md py-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:border-light-primary font-label text-label-sm uppercase tracking-wider">Sport</button>
+            <button type="button" data-cat="Rose Gold" onclick="filterByCategory(&#39;Rose Gold&#39;)" class="cat-pill px-md py-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:border-light-primary font-label text-label-sm uppercase tracking-wider">Rose Gold</button>
+            <button type="button" data-cat="Minimalist" onclick="filterByCategory(&#39;Minimalist&#39;)" class="cat-pill px-md py-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:border-light-primary font-label text-label-sm uppercase tracking-wider">Minimalist</button>
+            <button type="button" data-cat="Diamond-Style" onclick="filterByCategory(&#39;Diamond-Style&#39;)" class="cat-pill px-md py-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:border-light-primary font-label text-label-sm uppercase tracking-wider">Diamond-Style</button>
+          </div>
+
+          <!-- Product Grid -->
+          <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-xl items-stretch">
+            <!-- Rendered by JS from catalog data -->
+          </div>
+        </div>
+      </section>
+
+      <!-- New Arrivals Highlight Band -->
+      <section id="new-arrivals" class="max-w-7xl mx-auto px-md md:px-xl py-3xl">
+        <div class="bg-matte-black text-ivory-white rounded-DEFAULT overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-center">
+          <div class="lg:col-span-7 p-xl md:p-3xl flex flex-col gap-lg">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest text-champagne-gold">New Arrivals • Exclusive Edition</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-ivory-white text-balance">
+              Sovereign Heritage
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface max-w-prose text-pretty">
+              Featuring our 2026 automatic exhibition caseback, anti-reflective sapphire glass, and hand-stitched full-grain leather straps. Limited allocation available for Dhaka and nationwide delivery.
+            </p>
+            <div class="grid grid-cols-3 gap-lg border-t border-dark-outline-variant pt-lg max-w-md">
+              <div>
+                <p data-design-text-token="mono-md" class="font-mono text-mono-md text-champagne-gold tabular-nums">40 mm</p>
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-silver">316L Steel</p>
+              </div>
+              <div>
+                <p data-design-text-token="mono-md" class="font-mono text-mono-md text-champagne-gold tabular-nums">5 ATM</p>
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-silver">Waterproof</p>
+              </div>
+              <div>
+                <p data-design-text-token="mono-md" class="font-mono text-mono-md text-champagne-gold tabular-nums">2 Years</p>
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-silver">Warranty</p>
+              </div>
+            </div>
+            <div class="pt-sm">
+              <button type="button" onclick="openQuickView(1)" class="inline-flex items-center justify-center px-xl py-md bg-champagne-gold text-matte-black rounded-sm uppercase tracking-widest hover:bg-ivory-white transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Inspect Sovereign Noir</span>
+              </button>
+            </div>
+          </div>
+          <div class="lg:col-span-5 h-full min-h-[340px] bg-dark-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBJ_AJHPOp2IX1US7iEb1-SgJjtYk8-MtDkhB-FmN7fejhQ9OAE0y3A1XZzhbpK5djyLRejELgw2Nhkpcq9STZp6G0Llbbiv4W0JcnD8mQShsvsjpGGk26KJkUJAg25JdYhPNlXhJ6azy1LhJE3ORsQxufHYONSUnA8br1_NPfJCM6etVsT00v5fawUVneqU42-mIzBU8DaTuxMctTGdu1Ip1YIEEzSuI6N33p_NwEPyo9sZi_u-BtCw8LUlLq4Rg" alt="CHRONOVA Exclusive Sovereign Heritage Steel Watch" class="w-full h-full object-cover" data-stitch-original-src="47d6026fe43b39f4===../../images/watch_men_sport_steel.jpg">
+          </div>
+        </div>
+      </section>
+
+      <!-- Brand Story Section -->
+      <section id="about" class="bg-light-surface-container-low border-y border-light-outline-variant py-3xl">
+        <div class="max-w-7xl mx-auto px-md md:px-xl grid grid-cols-1 lg:grid-cols-12 gap-2xl items-center">
+          <div class="lg:col-span-6 overflow-hidden rounded-DEFAULT border border-light-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB0EP1GccZ_rew3wZX8-gBB6yyMlFXCAn0xWVQXNQ49098GX2cwv-Wn035DBs7bXq9uR3WR3Bs4VpfpbvTy6l3sbhoMbHvQEcHk077ZPDBsQDaX009vFe-zmw8TZdhX5bUOfDwP8-Fyyyg1CoaHSsFKIWaUKLWKk40imAO9eU9rK1yvCnyr4k5RB0_deBURnmx_bN17uEMSWsO07u1aSJ8mk7yHWFaSCQtMZISg6DjcK4cp6jm3zrmLUEP-gUY" alt="Master watchmaker assembling a mechanical movement" class="w-full h-full object-cover aspect-[4/3]" data-stitch-original-src="3ac89e7d7db62df8===../../images/brand_craftsmanship.jpg">
+          </div>
+          <div class="lg:col-span-6 flex flex-col gap-lg">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest text-light-secondary">Our Maison</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+              Built for Legacy.
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+              CHRONOVA was founded on a quiet conviction: a fine timepiece is more than an instrument—it is your signature. Drawing from Swiss horological discipline and contemporary minimalism, every watch undergoes 72-hour precision testing before arriving in our signature presentation box.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-lg pt-sm">
+              <div class="p-lg bg-light-surface-container-lowest border border-light-outline-variant rounded-sm">
+                <span class="material-symbols-outlined text-[22px] text-light-secondary mb-xs">verified</span>
+                <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">100% Authentic</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Serialized warranty card and certificate of origin with every order.</p>
+              </div>
+              <div class="p-lg bg-light-surface-container-lowest border border-light-outline-variant rounded-sm">
+                <span class="material-symbols-outlined text-[22px] text-light-secondary mb-xs">diamond</span>
+                <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Sapphire &amp; Steel</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Scratch-resistant crystal and hypoallergenic surgical-grade cases.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Customer Testimonials -->
+      <section class="max-w-7xl mx-auto px-md md:px-xl py-3xl">
+        <div class="text-center max-w-2xl mx-auto mb-2xl flex flex-col gap-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest text-light-secondary">Client Voices</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Worn Across Bangladesh</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-xl items-stretch">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-DEFAULT p-xl flex flex-col justify-between gap-lg">
+            <div class="flex flex-col gap-md">
+              <div class="flex items-center gap-xs text-light-secondary">
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                &#34;The Sovereign Noir Chronograph feels effortlessly refined on the wrist. Delivered to Gulshan within 18 hours in a gorgeous presentation box.&#34;
+              </p>
+            </div>
+            <div class="border-t border-light-outline-variant pt-md">
+              <p data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Tariq Rahman</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Dhaka • Verified Collector</p>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-DEFAULT p-xl flex flex-col justify-between gap-lg">
+            <div class="flex flex-col gap-md">
+              <div class="flex items-center gap-xs text-light-secondary">
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                &#34;Bought the Lumière Rose Gold for our anniversary. The mother-of-pearl dial catches the light beautifully—paid seamlessly via bKash.&#34;
+              </p>
+            </div>
+            <div class="border-t border-light-outline-variant pt-md">
+              <p data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Nadia Karim</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Banani, Dhaka • Verified Buyer</p>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-DEFAULT p-xl flex flex-col justify-between gap-lg">
+            <div class="flex flex-col gap-md">
+              <div class="flex items-center gap-xs text-light-secondary">
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                &#34;Cash on Delivery to Chattogram arrived in 3 days with full sealed packaging. The leather strap quality rivals Swiss boutiques.&#34;
+              </p>
+            </div>
+            <div class="border-t border-light-outline-variant pt-md">
+              <p data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Farhan Chowdhury</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Chattogram • Verified Buyer</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Bangladesh E-Commerce Trust & Newsletter -->
+      <section class="bg-light-surface-container-low border-t border-light-outline-variant py-3xl">
+        <div class="max-w-7xl mx-auto px-md md:px-xl grid grid-cols-1 lg:grid-cols-12 gap-2xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-md">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest text-light-secondary">Bangladesh Concierge</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Delivery &amp; Payments</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+              Enjoy 24-hour express courier across Dhaka Metro and 3–5 day insured delivery nationwide. Pay with bKash, Nagad, Visa/Mastercard, or Cash on Delivery—backed by 7-day hassle-free returns.
+            </p>
+            <div class="flex flex-wrap items-center gap-sm pt-xs">
+              <span data-design-text-token="label-sm" class="px-md py-xs bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-label text-label-sm text-light-on-surface">bKash</span>
+              <span data-design-text-token="label-sm" class="px-md py-xs bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-label text-label-sm text-light-on-surface">Nagad</span>
+              <span data-design-text-token="label-sm" class="px-md py-xs bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-label text-label-sm text-light-on-surface">Cash on Delivery</span>
+              <span data-design-text-token="label-sm" class="px-md py-xs bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-label text-label-sm text-light-on-surface">Visa / Mastercard</span>
+            </div>
+          </div>
+
+          <!-- Newsletter Card -->
+          <div class="lg:col-span-6 bg-light-surface-container-lowest border border-light-outline-variant rounded-DEFAULT p-xl flex flex-col gap-md">
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Private Collector&#39;s List</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Receive early access to limited editions and private Dhaka salon previews.
+            </p>
+            <form id="newsletter-form" onsubmit="handleNewsletter(event)" class="flex flex-col sm:flex-row gap-sm">
+              <input id="newsletter-email" type="email" required placeholder="Enter your email address" aria-label="Email address for newsletter" class="flex-1 px-md py-md bg-light-surface-container-lowest border border-light-outline-variant rounded-sm text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-champagne-gold">
+              <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="px-xl py-md bg-light-primary text-light-on-primary rounded-sm uppercase tracking-widest hover:bg-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Subscribe</span>
+              </button>
+            </form>
+            <p id="newsletter-msg" data-design-text-token="label-sm" class="hidden font-label text-label-sm text-success">Thank you. You are now on the CHRONOVA private list.</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-matte-black text-ivory-white border-t border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-md md:px-xl py-3xl grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2xl">
+        <div class="flex flex-col gap-md">
+          <span data-design-text-token="title-lg" class="font-display text-title-lg tracking-widest text-ivory-white uppercase">CHRONOVA</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+            Time Is Your Signature. Luxury timepieces curated for collectors in Bangladesh.
+          </p>
+          <div class="flex items-center gap-md pt-xs">
+            <a href="#contact" aria-label="Instagram" class="text-dark-on-surface-variant hover:text-champagne-gold transition-colors duration-state-change font-label text-label-sm uppercase tracking-wider">Instagram</a>
+            <a href="#contact" aria-label="Facebook" class="text-dark-on-surface-variant hover:text-champagne-gold transition-colors duration-state-change font-label text-label-sm uppercase tracking-wider">Facebook</a>
+            <a href="#contact" aria-label="YouTube" class="text-dark-on-surface-variant hover:text-champagne-gold transition-colors duration-state-change font-label text-label-sm uppercase tracking-wider">YouTube</a>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-sm">
+          <h4 data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-widest text-champagne-gold mb-xs">Collections</h4>
+          <a href="#collections" onclick="filterByGender(&#39;Men&#39;)" class="font-body text-body-md text-dark-on-surface-variant hover:text-ivory-white">Men&#39;s Watches</a>
+          <a href="#collections" onclick="filterByGender(&#39;Women&#39;)" class="font-body text-body-md text-dark-on-surface-variant hover:text-ivory-white">Women&#39;s Watches</a>
+          <a href="#new-arrivals" class="font-body text-body-md text-dark-on-surface-variant hover:text-ivory-white">New Arrivals</a>
+          <a href="#collections" onclick="filterByCategory(&#39;Chronograph&#39;)" class="font-body text-body-md text-dark-on-surface-variant hover:text-ivory-white">Chronographs</a>
+        </div>
+
+        <div class="flex flex-col gap-sm">
+          <h4 data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-widest text-champagne-gold mb-xs">Client Care</h4>
+          <a href="#contact" class="font-body text-body-md text-dark-on-surface-variant hover:text-ivory-white">Track Your Order</a>
+          <a href="#contact" class="font-body text-body-md text-dark-on-surface-variant hover:text-ivory-white">2-Year Official Warranty</a>
+          <a href="#contact" class="font-body text-body-md text-dark-on-surface-variant hover:text-ivory-white">7-Day Return &amp; Refund Policy</a>
+          <a href="#contact" class="font-body text-body-md text-dark-on-surface-variant hover:text-ivory-white">Dhaka &amp; Nationwide Delivery</a>
+        </div>
+
+        <div class="flex flex-col gap-sm">
+          <h4 data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-widest text-champagne-gold mb-xs">Dhaka Flagship &amp; Concierge</h4>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">Road 71, Gulshan-2, Dhaka 1212, Bangladesh</p>
+          <p data-design-text-token="mono-md" class="font-mono text-mono-md text-ivory-white tabular-nums">+880 1711-000000</p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">concierge@chronova.com.bd</p>
+        </div>
+      </div>
+      <div class="border-t border-dark-outline-variant px-md md:px-xl py-lg text-center">
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">© 2026 CHRONOVA Horology Bangladesh. All rights reserved.</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Floating WhatsApp Concierge Button -->
+  <a href="https://wa.me/8801711000000" target="_blank" rel="noopener noreferrer" aria-label="Chat with CHRONOVA on WhatsApp" class="fixed bottom-lg right-lg z-40 inline-flex items-center gap-sm px-lg py-md rounded-full bg-matte-black text-ivory-white border border-champagne-gold hover:bg-champagne-gold hover:text-matte-black transition-colors duration-state-change shadow-lg">
+    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chat</span>
+    <span data-design-text-token="label-lg" class="font-label text-label-lg hidden sm:inline">WhatsApp Concierge</span>
+  </a>
+
+  <!-- Quick View Modal -->
+  <div id="quick-view-modal" class="hidden fixed inset-0 z-50 bg-matte-black/75 flex items-center justify-center p-md" role="dialog" aria-modal="true" aria-labelledby="qv-title">
+    <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-DEFAULT max-w-3xl w-full overflow-hidden grid grid-cols-1 md:grid-cols-2 relative">
+      <button type="button" onclick="closeQuickView()" aria-label="Close quick view" class="absolute top-md right-md z-10 w-9 h-9 rounded-full bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-on-surface hover:border-light-primary">
+        <span class="material-symbols-outlined text-[20px]">close</span>
+      </button>
+      <div class="bg-light-surface-container-low aspect-[3/4] md:aspect-auto">
+        <img id="qv-img" src="https://lh3.googleusercontent.com/aida/ALJJyrB8Tm5v8GAsqsKB_1L4n3bS4W3IBwvApfzZmx08QpczohMdWsOXfXSLFcQ35QSJaAUHvaDZCnQeWZJt3EY8UhVyBJdWf1aQAaWr5y1REjOLdfaGiZkM8ibSGYIbI4i1h28gyNIR-YhjVmQ78x-Tutn4Cygp774F3CnDF_p_Xg_G0cdUugGAQmr7M-uPuZZpVDxUdYIvANrUuTUt8814W-9vwGpFXU1xgG9KnMhVG4DZx0mMtOETOGUdNka99Ib8WA" alt class="w-full h-full object-cover" data-stitch-original-src="ecb1347cc370554f===../../images/watch_men_chronograph.jpg">
+      </div>
+      <div class="p-xl flex flex-col justify-between gap-md">
+        <div class="flex flex-col gap-sm">
+          <span id="qv-category" data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest text-light-secondary"></span>
+          <h3 id="qv-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface"></h3>
+          <div class="flex items-baseline gap-sm">
+            <span id="qv-price" data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface tabular-nums"></span>
+            <span id="qv-old-price" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant line-through tabular-nums"></span>
+          </div>
+          <p id="qv-desc" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant pt-xs"></p>
+          <div class="grid grid-cols-2 gap-sm border-y border-light-outline-variant py-md my-xs">
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant block">Movement</span>
+              <span id="qv-movement" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface"></span>
+            </div>
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant block">Case</span>
+              <span id="qv-case" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface"></span>
+            </div>
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant block">Strap</span>
+              <span id="qv-strap" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface"></span>
+            </div>
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant block">Water Resistance</span>
+              <span id="qv-water" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface"></span>
+            </div>
+          </div>
+        </div>
+        <div class="flex flex-col gap-sm">
+          <button id="qv-add-btn" type="button" class="w-full py-md bg-light-primary text-light-on-primary rounded-sm uppercase tracking-widest hover:bg-light-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Add to Bag</span>
+          </button>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant text-center">2-Year Official Warranty • Free Dhaka Delivery</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-over Shopping Bag Drawer -->
+  <div id="cart-drawer" class="hidden fixed inset-0 z-50 bg-matte-black/60 flex justify-end" role="dialog" aria-modal="true" aria-label="Shopping Bag">
+    <div class="bg-light-surface-container-lowest w-full max-w-md h-full flex flex-col justify-between border-l border-light-outline-variant">
+      <div class="p-lg border-b border-light-outline-variant flex items-center justify-between">
+        <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Your Shopping Bag</h3>
+        <button id="cart-close-btn" type="button" aria-label="Close bag" class="w-9 h-9 rounded-full flex items-center justify-center text-light-on-surface hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+      <div id="cart-items" class="flex-1 overflow-y-auto p-lg flex flex-col gap-md">
+        <!-- Populated by JS -->
+      </div>
+      <div class="p-lg border-t border-light-outline-variant bg-light-surface-container-low flex flex-col gap-md">
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Subtotal (BDT)</span>
+          <span id="cart-subtotal" data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface tabular-nums">৳ 38,500</span>
+        </div>
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Payable via bKash, Nagad, Cards, or Cash on Delivery.</p>
+        <button type="button" onclick="alert(&#39;Proceeding to CHRONOVA Secure Checkout (bKash / Nagad / COD)&#39;)" class="w-full py-md bg-light-primary text-light-on-primary rounded-sm uppercase tracking-widest hover:bg-light-primary-container transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Proceed to Checkout</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="ecb1347cc370554f===../../images/watch_men_chronograph.jpg|||5a4da07eebb86e3e===../../images/watch_men_classic_leather.jpg|||47d6026fe43b39f4===../../images/watch_men_sport_steel.jpg|||c79e8dd5fd955ced===../../images/watch_women_rose_gold.jpg|||42f83427345686b9===../../images/watch_women_minimalist.jpg|||41486ad21ef0fe68===../../images/watch_women_diamond_leather.jpg">
+    const watches = [
+      {
+        id: 1,
+        name: "Sovereign Noir",
+        gender: "Men",
+        category: "Chronograph",
+        price: 38500,
+        oldPrice: 44000,
+        rating: "4.9",
+        reviews: 42,
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrB8Tm5v8GAsqsKB_1L4n3bS4W3IBwvApfzZmx08QpczohMdWsOXfXSLFcQ35QSJaAUHvaDZCnQeWZJt3EY8UhVyBJdWf1aQAaWr5y1REjOLdfaGiZkM8ibSGYIbI4i1h28gyNIR-YhjVmQ78x-Tutn4Cygp774F3CnDF_p_Xg_G0cdUugGAQmr7M-uPuZZpVDxUdYIvANrUuTUt8814W-9vwGpFXU1xgG9KnMhVG4DZx0mMtOETOGUdNka99Ib8WA",
+        swatches: ["bg-matte-black", "bg-champagne-gold", "bg-silver"],
+        movement: "Automatic Cal. CH-01",
+        caseSpec: "42mm 316L Steel",
+        strap: "Brushed Steel",
+        water: "10 ATM (100m)",
+        desc: "Precision column-wheel chronograph with matte obsidian dial and champagne-gold indices."
+      },
+      {
+        id: 2,
+        name: "Aurelia Classic Ivory",
+        gender: "Men",
+        category: "Luxury Classic",
+        price: 29500,
+        oldPrice: 34000,
+        rating: "4.8",
+        reviews: 31,
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrBf6HydbfaTa6lXHcG-xramc1I-r_W1ocHb6-diMaBto6yis-zeVb09itVTLDDzsaqs1UphHvdj0y0CD_2ugRnjrgEYZ3jHUglfQiXOId0z5G8ZpKZAhKwsunJuQcan8tRXSAToWJbwW2IiOqxmeEYwnYcTCtIlhkKXNl22iGQ7ocbtfPMl5A_gqkR34f3IV-gD6sFWOunmJzK83zaaru4RxvJmVbELy-d86drwAMJ9qe6CZFcdPeiEDrvF8GpC9Z0B04Q",
+        swatches: ["bg-champagne-gold", "bg-matte-black"],
+        movement: "Swiss Quartz Ronda",
+        caseSpec: "40mm Gold PVD",
+        strap: "Alligator Leather",
+        water: "5 ATM (50m)",
+        desc: "Ultra-thin dress profile paired with a hand-stitched espresso leather strap."
+      },
+      {
+        id: 3,
+        name: "Vanguard Integrated Steel",
+        gender: "Men",
+        category: "Sport",
+        price: 34000,
+        oldPrice: 39500,
+        rating: "4.9",
+        reviews: 27,
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrBJ_AJHPOp2IX1US7iEb1-SgJjtYk8-MtDkhB-FmN7fejhQ9OAE0y3A1XZzhbpK5djyLRejELgw2Nhkpcq9STZp6G0Llbbiv4W0JcnD8mQShsvsjpGGk26KJkUJAg25JdYhPNlXhJ6azy1LhJE3ORsQxufHYONSUnA8br1_NPfJCM6etVsT00v5fawUVneqU42-mIzBU8DaTuxMctTGdu1Ip1YIEEzSuI6N33p_NwEPyo9sZi_u-BtCw8LUlLq4Rg",
+        swatches: ["bg-silver", "bg-matte-black"],
+        movement: "Automatic 28,800 vph",
+        caseSpec: "41mm Brushed Steel",
+        strap: "Integrated Link",
+        water: "10 ATM (100m)",
+        desc: "Sunburst silver-slate dial housed in a sculpted tonneau-inspired steel case."
+      },
+      {
+        id: 4,
+        name: "Lumière Rose Gold Pavé",
+        gender: "Women",
+        category: "Rose Gold",
+        price: 32500,
+        oldPrice: 37000,
+        rating: "5.0",
+        reviews: 54,
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrDA1mRcbK2Ko2FyOzIpOCFI4b0Q5ZzYdK7OtD-TwdrJHm_xeCkx00t4NYAecfbFOEmRweftgV230to8WNXiga8VnvJLaP1DGN6No6p9c_SEybHETxSbZQaMZ3XMYGtsBdzwxmUYD6-XejRNKVLvUD7I--7obyzMSpyGNT0q7XFtSijRalEmOg9oROAvzAQyjrej8LDJd6TQY1VJB7zlviRFY6HL2U7G-MjbPHEf_D2Mgzp6lmfcfeYsB5fkDscnuw",
+        swatches: ["bg-champagne-gold", "bg-silver"],
+        movement: "Swiss Quartz Caliber",
+        caseSpec: "32mm Rose Gold PVD",
+        strap: "Sculpted Bracelet",
+        water: "5 ATM (50m)",
+        desc: "Shimmering mother-of-pearl dial framed by a delicate diamond-style bezel."
+      },
+      {
+        id: 5,
+        name: "Élan Minimalist Mesh",
+        gender: "Women",
+        category: "Minimalist",
+        price: 21500,
+        oldPrice: 25000,
+        rating: "4.8",
+        reviews: 39,
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrBlvgdBAu5-saQ5lCcvwj5ArjIrN1MkH1JvmG8oVg8QITTSNIqoZYeNy01lY_RVKm4GtT7ZDZnqR1wXRv47FIueEo62VHJ2HGEh_MQqSroGvPnAWCQ4X4uz4xNbSHDty4ldFNN1Qmb8ZX4zYanhWsmubJ4gr_E8ervDg15sLjxn35RFjdHbd1xBF9egI8Om-zVRk5pZvqlttv-zN0S6PX-0xBD04LZE_Zq2yLrTL9n7TQL5QiLPoFQZsQDRCDcoIY0",
+        swatches: ["bg-champagne-gold", "bg-ivory-white", "bg-silver"],
+        movement: "Japanese Slim Quartz",
+        caseSpec: "30mm Champagne Gold",
+        strap: "Milanese Mesh",
+        water: "3 ATM (30m)",
+        desc: "Featherlight minimalist silhouette with an adjustable woven gold mesh bracelet."
+      },
+      {
+        id: 6,
+        name: "Celeste Diamond Leather",
+        gender: "Women",
+        category: "Diamond-Style",
+        price: 27500,
+        oldPrice: 31500,
+        rating: "4.9",
+        reviews: 23,
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrDwbUorvE_AusPkUsbY4b_dbzjrYyJWWTHdAt7Mqf2cFImiLSFRWPFZlc-piVEVN45dGEX7FSzbvdoteetrTq6IXuVXRlIdHe0ztk7SCrwmeLWwsAb7NzlK8jjaTPX_Yv8WBaAJeM0CfMV9iDkvRl21X5FL7FnVU1W5tqbieR0kdloyhuDd0_1kfFbpwVNqEmDnXG5swq0FqPClYZrHE-hAJ4wRjSUI0eDdriceb_Rjl2AsK0ktQnKBfD5zY9S7o0VSQG1_3Q",
+        swatches: ["bg-silver", "bg-champagne-gold"],
+        movement: "Swiss Quartz Caliber",
+        caseSpec: "34mm 316L Steel",
+        strap: "Taupe Calfskin",
+        water: "5 ATM (50m)",
+        desc: "Guilloché silver dial accented with faceted crystal hour markers and supple calfskin."
+      }
+    ];
+
+    let activeGender = "All";
+    let activeCategory = "All";
+    let searchQuery = "";
+    let wishlist = new Set();
+    let cart = [{ ...watches[0], qty: 1 }];
+
+    function formatBDT(num) {
+      return "৳ " + num.toLocaleString("en-IN");
+    }
+
+    function filterByGender(gender) {
+      activeGender = gender;
+      document.querySelectorAll(".gender-tab").forEach(btn => {
+        const isSelected = btn.dataset.genderTab === gender;
+        btn.classList.toggle("bg-light-primary", isSelected);
+        btn.classList.toggle("text-light-on-primary", isSelected);
+        btn.classList.toggle("text-light-on-surface-variant", !isSelected);
+      });
+      renderCatalog();
+    }
+
+    function filterByCategory(cat) {
+      activeCategory = cat;
+      document.querySelectorAll(".cat-pill").forEach(btn => {
+        const isSelected = btn.dataset.cat === cat;
+        btn.classList.toggle("bg-light-primary", isSelected);
+        btn.classList.toggle("text-light-on-primary", isSelected);
+        btn.classList.toggle("border-light-primary", isSelected);
+        btn.classList.toggle("bg-light-surface-container-lowest", !isSelected);
+        btn.classList.toggle("text-light-on-surface-variant", !isSelected);
+        btn.classList.toggle("border-light-outline-variant", !isSelected);
+      });
+      renderCatalog();
+    }
+
+    function toggleWishlist(id) {
+      if (wishlist.has(id)) wishlist.delete(id);
+      else wishlist.add(id);
+      const badge = document.getElementById("wishlist-count");
+      badge.textContent = wishlist.size;
+      badge.classList.toggle("hidden", wishlist.size === 0);
+      renderCatalog();
+    }
+
+    function addToCart(id) {
+      const item = watches.find(w => w.id === id);
+      if (!item) return;
+      const existing = cart.find(c => c.id === id);
+      if (existing) existing.qty += 1;
+      else cart.push({ ...item, qty: 1 });
+      renderCart();
+      openCart();
+    }
+
+    function renderCart() {
+      const container = document.getElementById("cart-items");
+      const countBadge = document.getElementById("cart-count");
+      const subtotalEl = document.getElementById("cart-subtotal");
+      const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+      const totalAmt = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+
+      countBadge.textContent = totalQty;
+      subtotalEl.textContent = formatBDT(totalAmt);
+
+      if (cart.length === 0) {
+        container.innerHTML = `<p class="font-body text-body-md text-light-on-surface-variant text-center py-2xl">Your shopping bag is currently empty.</p>`;
+        return;
+      }
+
+      container.innerHTML = cart.map(item => `
+        <div class="flex gap-md border-b border-light-outline-variant pb-md">
+          <img src="${item.image}" alt="${item.name}" class="w-20 h-24 object-cover rounded-sm bg-light-surface-container-low" />
+          <div class="flex-1 flex flex-col justify-between">
+            <div>
+              <h4 class="font-title text-title-md text-light-on-surface">${item.name}</h4>
+              <p class="font-label text-label-sm text-light-secondary">${item.strap}</p>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="font-body text-body-md text-light-on-surface tabular-nums">${formatBDT(item.price)} &times; ${item.qty}</span>
+              <button type="button" onclick="removeFromCart(${item.id})" class="font-label text-label-sm text-light-on-surface-variant hover:text-light-error uppercase tracking-wider">Remove</button>
+            </div>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function removeFromCart(id) {
+      cart = cart.filter(c => c.id !== id);
+      renderCart();
+    }
+
+    function openCart() {
+      document.getElementById("cart-drawer").classList.remove("hidden");
+    }
+
+    function closeCart() {
+      document.getElementById("cart-drawer").classList.add("hidden");
+    }
+
+    function openQuickView(id) {
+      const w = watches.find(item => item.id === id);
+      if (!w) return;
+      document.getElementById("qv-img").src = w.image;
+      document.getElementById("qv-img").alt = w.name;
+      document.getElementById("qv-category").textContent = `${w.gender}'s • ${w.category}`;
+      document.getElementById("qv-title").textContent = w.name;
+      document.getElementById("qv-price").textContent = formatBDT(w.price);
+      document.getElementById("qv-old-price").textContent = formatBDT(w.oldPrice);
+      document.getElementById("qv-desc").textContent = w.desc;
+      document.getElementById("qv-movement").textContent = w.movement;
+      document.getElementById("qv-case").textContent = w.caseSpec;
+      document.getElementById("qv-strap").textContent = w.strap;
+      document.getElementById("qv-water").textContent = w.water;
+      document.getElementById("qv-add-btn").onclick = () => { closeQuickView(); addToCart(w.id); };
+      document.getElementById("quick-view-modal").classList.remove("hidden");
+    }
+
+    function closeQuickView() {
+      document.getElementById("quick-view-modal").classList.add("hidden");
+    }
+
+    function handleNewsletter(e) {
+      e.preventDefault();
+      document.getElementById("newsletter-msg").classList.remove("hidden");
+      document.getElementById("newsletter-email").value = "";
+    }
+
+    function renderCatalog() {
+      const sortVal = document.getElementById("sort-select").value;
+      let list = watches.filter(w => {
+        const matchGender = activeGender === "All" || w.gender === activeGender;
+        const matchCat = activeCategory === "All" || w.category === activeCategory;
+        const matchSearch = !searchQuery || w.name.toLowerCase().includes(searchQuery) || w.category.toLowerCase().includes(searchQuery) || w.strap.toLowerCase().includes(searchQuery);
+        return matchGender && matchCat && matchSearch;
+      });
+
+      if (sortVal === "price-asc") list.sort((a, b) => a.price - b.price);
+      if (sortVal === "price-desc") list.sort((a, b) => b.price - a.price);
+
+      const grid = document.getElementById("product-grid");
+      if (list.length === 0) {
+        grid.innerHTML = `<div class="col-span-full text-center py-2xl"><p class="font-body text-body-lg text-light-on-surface-variant">No timepieces match your current filter. Try resetting to All Styles.</p></div>`;
+        return;
+      }
+
+      grid.innerHTML = list.map(w => {
+        const isWished = wishlist.has(w.id);
+        return `
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-DEFAULT flex flex-col justify-between overflow-hidden hover:border-champagne-gold transition-colors duration-state-change ease-state-change">
+          <div class="relative bg-light-surface-container-low aspect-[3/4] overflow-hidden">
+            <img src="${w.image}" alt="${w.name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-zoom ease-image-zoom" />
+            <button type="button" onclick="toggleWishlist(${w.id})" aria-label="Toggle wishlist for ${w.name}" class="absolute top-md right-md w-9 h-9 rounded-full bg-light-surface-container-lowest/90 border border-light-outline-variant flex items-center justify-center ${isWished ? 'text-light-secondary' : 'text-light-on-surface'} hover:text-light-secondary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" style="${isWished ? "font-variation-settings: 'FILL' 1;" : ""}">favorite</span>
+            </button>
+            <div class="absolute inset-x-md bottom-md opacity-0 group-hover:opacity-100 transition-opacity duration-state-change">
+              <button type="button" onclick="openQuickView(${w.id})" class="w-full py-sm bg-light-surface-container-lowest/95 border border-light-outline-variant text-light-on-surface rounded-sm flex items-center justify-center gap-xs hover:border-light-primary">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">visibility</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider">Quick View</span>
+              </button>
+            </div>
+          </div>
+          <div class="p-lg flex flex-col gap-sm">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest text-light-secondary">${w.category}</span>
+              <div class="flex items-center gap-xs text-light-secondary">
+                <span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">${w.rating} (${w.reviews})</span>
+              </div>
+            </div>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">${w.name}</h3>
+            <div class="flex items-center gap-sm">
+              ${w.swatches.map((sw, idx) => `<span class="w-3.5 h-3.5 rounded-full ${sw} border border-light-outline-variant ${idx === 0 ? 'ring-1 ring-offset-1 ring-champagne-gold' : ''}"></span>`).join("")}
+            </div>
+            <div class="flex items-baseline gap-sm pt-xs">
+              <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface tabular-nums">${formatBDT(w.price)}</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant line-through tabular-nums">${formatBDT(w.oldPrice)}</span>
+            </div>
+          </div>
+          <footer class="px-lg pb-lg">
+            <button type="button" onclick="addToCart(${w.id})" class="w-full py-md bg-light-primary text-light-on-primary rounded-sm uppercase tracking-widest hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Add to Bag</span>
+            </button>
+          </footer>
+        </article>
+        `;
+      }).join("");
+    }
+
+    // Event listeners
+    document.getElementById("mobile-menu-btn").addEventListener("click", () => {
+      document.getElementById("mobile-nav-drawer").classList.toggle("hidden");
+    });
+    document.getElementById("search-toggle-btn").addEventListener("click", () => {
+      document.getElementById("search-bar-drawer").classList.toggle("hidden");
+      document.getElementById("smart-search-input").focus();
+    });
+    document.getElementById("search-close-btn").addEventListener("click", () => {
+      document.getElementById("search-bar-drawer").classList.add("hidden");
+    });
+    document.getElementById("smart-search-input").addEventListener("input", (e) => {
+      searchQuery = e.target.value.trim().toLowerCase();
+      renderCatalog();
+    });
+    document.getElementById("cart-open-btn").addEventListener("click", openCart);
+    document.getElementById("cart-close-btn").addEventListener("click", closeCart);
+
+    // Initial render
+    renderCatalog();
+    renderCart();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "CHRONOVA",
+  "description": "CHRONOVA — Time Is Your Signature. Luxury timepiece storefront featuring curated men's and women's watches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">CHRONOVA</string>
+    <string name="brand_tagline">Time Is Your Signature</string>
+    <string name="announcement_bar">Complimentary 24H Express Delivery in Dhaka • bKash, Nagad &amp; Cash on Delivery • 2-Year Official Warranty</string>
+    <string name="hero_eyebrow">CHRONOVA • HAUTE HORLOGERIE</string>
+    <string name="hero_headline">Elegance That Stands The Test of Time.</string>
+    <string name="hero_subtitle">Discover timeless craftsmanship. Define your own style with precision-engineered timepieces crafted in sapphire crystal and 316L steel.</string>
+    <string name="cta_shop_men">Shop Men</string>
+    <string name="cta_shop_women">Shop Women</string>
+    <string name="search_placeholder">Search watches by name or brand...</string>
+    <string name="whatsapp_concierge">WhatsApp Concierge</string>
+    <string name="cd_open_menu">Open navigation menu</string>
+    <string name="cd_search_timepieces">Search timepieces</string>
+    <string name="cd_wishlist">Wishlist</string>
+    <string name="cd_shopping_bag">Shopping bag</string>
+    <string name="cd_close">Close</string>
+</resources>
